@@ -1,0 +1,17 @@
+# local paths
+config.R
+
+# outputs (derived from restricted COG data)
+output/
+
+# not part of the code
+paper/
+go_away/
+
+# R / OS clutter
+Rplots.pdf
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+*.textClipping
